@@ -9,7 +9,7 @@ const links = [
   { label: 'Economist', href: 'https://www.economist.com/science-and-technology/2018/10/25/a-breathtaking-discovery' },
   { label: 'National Geographic', href: 'https://www.nationalgeographic.com/science/article/news-fossil-lungs-bird-dinosaurs-cretaceous-soft-tissue-paleontology' },
   { label: 'Audubon', href: 'https://www.audubon.org/news/this-fossil-probably-first-preserve-ancient-bird-lungs' },
-  { label: 'IflScience', href: 'https://www.economist.com/science-and-technology/2018/10/25/a-breathtaking-discoveryhttps://www.iflscience.com/firstever-fossilized-lungs-of-dinosaurera-bird-found-hint-at-the-origin-of-flight-50265' },
+  { label: 'IflScience', href: 'https://www.iflscience.com/firstever-fossilized-lungs-of-dinosaurera-bird-found-hint-at-the-origin-of-flight-50265' },
   { label: 'LiveScience', href: 'https://www.livescience.com/63880-oldest-fossil-bird-lung.html' },
   { label: 'Popular Science', href: 'https://www.popsci.com/lungs-birds-dinosaur-survival/' },
   { label: 'PNAS', href: 'https://www.pnas.org/doi/10.1073/pnas.1805803115' },
