@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import medullaryBone from "@/app/research-highlights/a-controversial-bone-tissue/medullary_bone.jpg"
 import { Heading } from "@/components/ui/typography";
 import { ResearchArticle, ResearchImage } from "@/components/research-article";
 import { createResearchMetadata } from "@/lib/research-highlights";
@@ -24,7 +23,7 @@ export default function Page() {
         ). My team and I at the IVPP are currently working on developing techniques to help us distinguish fossil pathologies from true medullary bone.
       </p>
 
-      <ResearchImage src={medullaryBone} alt="Enantiornithine bone tissue preserving medullary bone" maxWidth={500} />
+      <ResearchImage slug="a-controversial-bone-tissue" maxWidth={500} />
 
       <Heading as="h5" size="label" text='Abstract' />
       <p className="mb-4">
