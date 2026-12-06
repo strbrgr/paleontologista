@@ -1,4 +1,3 @@
-import chromeo from "@/app/research-highlights/nerdy-girl/chromeo.webp"
 import { ResearchArticle, ResearchImage } from "@/components/research-article";
 import { createResearchMetadata } from "@/lib/research-highlights";
 
@@ -14,7 +13,7 @@ export default function Page() {
       <p className="mb-4">
         A new species of enantiornithine closely related to Longipteryx and named in honor of the Chromeo Funklordz.
       </p>
-      <ResearchImage src={chromeo} alt="Image of Jingmai O'Connor and Chromeo" maxWidth={500} />
+      <ResearchImage slug="nerdy-girl" maxWidth={500} />
       </ResearchArticle>
   )
 }

@@ -1,4 +1,3 @@
-import mabirds from '@/app/research-highlights/99-ma-birds-in-amber/99-ma-birds.jpg'
 import { Heading } from "@/components/ui/typography";
 import { ResearchArticle, ResearchImage } from "@/components/research-article";
 import { createResearchMetadata } from "@/lib/research-highlights";
@@ -30,7 +29,7 @@ export default function Page() {
         So far six skeletal specimens have been uncovered, all of which have been described by me.
       </p>
 
-      <ResearchImage src={mabirds} alt="An enantiornithine bird leg trapped in amber" maxWidth={500} preload />
+      <ResearchImage slug="99-ma-birds-in-amber" maxWidth={500} preload />
 
       <Heading as="h5" size="label" text='Abstract' />
       <p className="mb-4">
