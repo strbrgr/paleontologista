@@ -1,3 +1,5 @@
+export const siteUrl = "https://paleontologista.com";
+
 /** Top-level pages, in navigation order. Priority feeds the sitemap. */
 export const pages = [
   { title: "Research Highlights", href: "/research-highlights", priority: 0.9 },

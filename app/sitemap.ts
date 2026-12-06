@@ -1,8 +1,6 @@
 import type { MetadataRoute } from "next";
 import { researchHighlights } from "@/lib/research-highlights";
-import { pages } from "@/lib/routes";
-
-const siteUrl = "https://paleontologista.com";
+import { pages, siteUrl } from "@/lib/routes";
 
 const staticRoutes = [
   { path: "/", priority: 1 },
