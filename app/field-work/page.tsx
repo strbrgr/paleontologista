@@ -1,9 +1,8 @@
 import { SeparatorLine } from "@/components/ui/separator-line";
 import { Heading } from "@/components/ui/typography";
-import { fieldWork } from "@/app/field-work/fieldWork";
+import { fieldWork, getImageDimensions, ImageType } from "@/app/field-work/fieldWork";
 import Image from "next/image";
 import Layout from "@/components/ui/layout";
-import { getImageDimensions, ImageType } from "@/components/ui/image";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
