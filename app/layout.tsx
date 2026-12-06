@@ -4,6 +4,7 @@ import { NavigationHeader } from "@/components/ui/navigation-menu";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Metadata } from "next";
+import { siteUrl } from "@/lib/routes";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://paleontologista.com"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Jingmai O'Connor",
     template: "%s | Jingmai O'Connor",
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
     title: "Dr. Jingmai O'Connor",
     description: "Curator of Fossil Reptiles at the Field Museum of Natural History in Chicago.",
     creator: "@paleontologista",
-    images: ["https://www.paleontologista.com/opengraph-image.jpg"],
+    images: ["/opengraph-image.jpg"],
   },
 };
 

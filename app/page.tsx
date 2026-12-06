@@ -1,3 +1,4 @@
+import { siteUrl } from "@/lib/routes";
 import { outlineButton } from "@/components/ui/button";
 import { Heading } from "@/components/ui/typography";
 import { SeparatorLine } from "@/components/ui/separator-line";
@@ -30,18 +31,18 @@ const websiteJsonLd = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://paleontologista.com/#website",
-      url: "https://paleontologista.com/",
+      "@id": `${siteUrl}/#website`,
+      url: `${siteUrl}/`,
       name: "Jingmai O'Connor",
       alternateName: "paleontologista",
-      publisher: { "@id": "https://paleontologista.com/#person" },
+      publisher: { "@id": `${siteUrl}/#person` },
     },
     {
       "@type": "Person",
-      "@id": "https://paleontologista.com/#person",
+      "@id": `${siteUrl}/#person`,
       name: "Jingmai O'Connor",
       alternateName: "Jingmai Kathleen O'Connor",
-      url: "https://paleontologista.com/",
+      url: `${siteUrl}/`,
       jobTitle: "Curator of Fossil Reptiles",
       worksFor: {
         "@type": "Organization",
