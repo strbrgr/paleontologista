@@ -1,17 +1,6 @@
 import { ActiveLink } from "./active-link";
 import Link from "next/link";
-
-const navItems = [
-  { title: "Research Highlights", href: "/research-highlights" },
-  { title: "Bio", href: "/biography" },
-  { title: "Bibliography", href: "/bibliography" },
-  { title: "CV", href: "/cv" },
-  { title: "Field Work", href: "/field-work" },
-  { title: "O'Connor Lab", href: "/oconnor-lab" },
-  { title: "Outreach", href: "/outreach" },
-  { title: "Children's Books", href: "/childrens-books" },
-  { title: "Contact", href: "/contact" },
-];
+import { pages } from "@/lib/routes";
 
 export function NavigationHeader() {
   return (
@@ -25,7 +14,7 @@ export function NavigationHeader() {
         </Link>
         <nav role="navigation" aria-label="Primary Navigation">
           <div className="flex flex-wrap justify-end gap-1">
-            {navItems.map((item) => (
+            {pages.map((item) => (
               <ActiveLink
                 key={item.href}
                 href={item.href}
