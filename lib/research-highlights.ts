@@ -1,5 +1,6 @@
 import type { StaticImageData } from "next/image";
 import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import archaeopteryx from "@/app/research-highlights/chicago-archaeopteryx/chicago_archaeopteryx.jpg";
 import babyEnantiornithines from "@/app/research-highlights/baby-enantiornithines-had-it-tough/baby_enantiornithines_had_it_tough_square.jpg";
 import trex from "@/app/research-highlights/a-mystery-of-tyrannosaur-proportions/trex.jpg";
@@ -177,33 +178,11 @@ export function getResearchHighlight(slug: string) {
 
 export function createResearchMetadata(slug: string): Metadata {
   const { title, summary } = getResearchHighlight(slug);
-  const url = `/research-highlights/${slug}`;
 
-  return {
+  return createPageMetadata({
     title,
     description: summary,
-    alternates: {
-      canonical: url,
-    },
-    authors: [{ name: "Jingmai O'Connor" }],
-    openGraph: {
-      type: "article",
-      url,
-      title,
-      description: summary,
-      siteName: "Jingmai O'Connor",
-      images: [
-        {
-          url: "/opengraph-image.jpg",
-          alt: title,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description: summary,
-      images: ["/opengraph-image.jpg"],
-    },
-  };
+    path: `/research-highlights/${slug}`,
+    type: "article",
+  });
 }
