@@ -14,7 +14,22 @@ import montana_2024 from "@/app/field-work/img/fieldwork_montana_2024.jpg";
 import qinghai from "@/app/field-work/img/fieldwork_qinghai_2005.jpg";
 import montana_2003 from "@/app/field-work/img/fieldwork_montana_2003.jpg";
 import { StaticImageData } from "next/image";
-import { ImageType } from "@/components/ui/image";
+
+export enum ImageType {
+  Square,
+  Vertical,
+  Horizontal,
+}
+
+const imageDimensions: Record<ImageType, { width: number; height: number }> = {
+  [ImageType.Square]: { width: 500, height: 500 },
+  [ImageType.Vertical]: { width: 375, height: 500 },
+  [ImageType.Horizontal]: { width: 800, height: 600 },
+};
+
+export function getImageDimensions(type: ImageType) {
+  return imageDimensions[type];
+}
 
 export const fieldWork: {
   year: string;
