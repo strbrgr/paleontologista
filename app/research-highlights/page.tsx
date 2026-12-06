@@ -1,21 +1,13 @@
 import Link from "next/link";
 import Image from "next/image";
-import type { Metadata } from "next";
+import { createPageMetadata } from "@/lib/metadata";
 import { researchHighlights } from "@/lib/research-highlights";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Research Highlights",
   description: "Read more about my most recent research.",
-  alternates: {
-    canonical: "/research-highlights",
-  },
-  openGraph: {
-    type: "website" as const,
-    url: "/research-highlights",
-    title: "Research Highlights",
-    description: "Read more about Jingmai O'Connor's research.",
-  },
-};
+  path: "/research-highlights",
+});
 
 export default function Page() {
   return (
