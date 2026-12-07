@@ -13,12 +13,7 @@ interface ActiveLinkProps {
 
 export function ActiveLink({ href, children, className }: ActiveLinkProps) {
   const pathname = usePathname();
-  const isActive = (href: string) => {
-    if (href === "/research-highlights") {
-      return pathname === href || pathname.startsWith("/research-highlights/");
-    }
-    return pathname === href;
-  };
+  const isActive = pathname === href || pathname.startsWith(`${href}/`);
 
   return (
     <Link
@@ -28,7 +23,7 @@ export function ActiveLink({ href, children, className }: ActiveLinkProps) {
         "hover:text-accent-foreground hover:underline",
         "focus:text-accent-foreground focus:underline focus:outline-none",
         "disabled:pointer-events-none disabled:opacity-50",
-        isActive(href) && "text-accent-foreground underline",
+        isActive && "text-accent-foreground underline",
         className,
       )}
     >

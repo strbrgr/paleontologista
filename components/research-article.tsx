@@ -11,15 +11,21 @@ type ResearchArticleProps = {
   children: ReactNode;
 };
 
-type ResearchImageProps = {
-  src: StaticImageData;
-  alt: string;
+type ResearchImageProps = (
+  | { src: StaticImageData; alt: string }
+  /** Use the image and alt text registered for this research highlight. */
+  | { slug: string }
+) & {
   /** Optional display width; the source aspect ratio is always preserved. */
   maxWidth?: number;
   preload?: boolean;
 };
 
-export function ResearchImage({ src, alt, maxWidth, preload }: ResearchImageProps) {
+export function ResearchImage({ maxWidth, preload, ...props }: ResearchImageProps) {
+  const { src, alt } =
+    "slug" in props
+      ? (({ image, alt }) => ({ src: image, alt }))(getResearchHighlight(props.slug))
+      : props;
   const width = Math.min(maxWidth ?? src.width, src.width);
   const height = Math.round((width * src.height) / src.width);
 

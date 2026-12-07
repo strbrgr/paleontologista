@@ -1,4 +1,3 @@
-import microraptor from "@/app/research-highlights/microraptors-last-meal/microraptor.jpg"
 import { Heading } from "@/components/ui/typography";
 import { ResearchArticle, ResearchImage } from "@/components/research-article";
 import { createResearchMetadata } from "@/lib/research-highlights";
@@ -24,7 +23,7 @@ export default function Page() {
         These specimens together indicate that <span className='italic'>Microraptor</span> was an agile, opportunistic predator that swallowed prey largely whole and head first, similar to most extant carnivorous birds and lizards.
       </p>
 
-      <ResearchImage src={microraptor} alt="A microraptor with a lizard in its stomach" maxWidth={500} />
+      <ResearchImage slug="microraptors-last-meal" maxWidth={500} />
 
       <Heading as="h5" size="label" text='Abstract' />
       <p className="mb-4">

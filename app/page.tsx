@@ -1,4 +1,5 @@
-import { buttonVariants } from "@/components/ui/button";
+import { siteUrl } from "@/lib/routes";
+import { outlineButton } from "@/components/ui/button";
 import { Heading } from "@/components/ui/typography";
 import { SeparatorLine } from "@/components/ui/separator-line";
 import Link from "next/link";
@@ -30,18 +31,18 @@ const websiteJsonLd = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://paleontologista.com/#website",
-      url: "https://paleontologista.com/",
+      "@id": `${siteUrl}/#website`,
+      url: `${siteUrl}/`,
       name: "Jingmai O'Connor",
       alternateName: "paleontologista",
-      publisher: { "@id": "https://paleontologista.com/#person" },
+      publisher: { "@id": `${siteUrl}/#person` },
     },
     {
       "@type": "Person",
-      "@id": "https://paleontologista.com/#person",
+      "@id": `${siteUrl}/#person`,
       name: "Jingmai O'Connor",
       alternateName: "Jingmai Kathleen O'Connor",
-      url: "https://paleontologista.com/",
+      url: `${siteUrl}/`,
       jobTitle: "Curator of Fossil Reptiles",
       worksFor: {
         "@type": "Organization",
@@ -112,13 +113,13 @@ export default function Page() {
             paleontologist.
           </Heading>
           <div className="flex flex-col gap-4 rounded-4xl w-fit">
-            <Link href="/biography" className={buttonVariants({ variant: "outline" })}>
+            <Link href="/biography" className={outlineButton}>
               Read my full bio
             </Link>
-            <Link href="/cv" className={buttonVariants({ variant: "outline" })}>
+            <Link href="/cv" className={outlineButton}>
               Have a look at my CV
             </Link>
-            <Link href="/bibliography" className={buttonVariants({ variant: "outline" })}>
+            <Link href="/bibliography" className={outlineButton}>
               See my bibliography
             </Link>
           </div>
@@ -218,7 +219,7 @@ export default function Page() {
             />
 
             <div className="w-fit">
-              <Link href="/contact" className={buttonVariants({ variant: "outline" })}>
+              <Link href="/contact" className={outlineButton}>
                 Get in touch
               </Link>
             </div>
@@ -254,7 +255,7 @@ export default function Page() {
             placeholder="blur"
           />
           <div className="flex justify-center">
-            <Link href="/field-work" className={buttonVariants({ variant: "outline" })}>
+            <Link href="/field-work" className={outlineButton}>
               More Content
             </Link>
           </div>

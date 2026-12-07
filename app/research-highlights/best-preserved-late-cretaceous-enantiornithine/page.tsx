@@ -1,4 +1,3 @@
-import late_cretaceous from "@/app/research-highlights/best-preserved-late-cretaceous-enantiornithine/late_cretaceous_enantiornithine.jpg"
 import { Heading } from "@/components/ui/typography";
 import { ResearchArticle, ResearchImage } from "@/components/research-article";
 import { createResearchMetadata } from "@/lib/research-highlights";
@@ -15,7 +14,7 @@ export default function Page() {
       <p className="mb-4">
         Late Cretaceous fossil birds are rare. When found, they are usually very incomplete hindering attempts to understand broad trends in avian evolution across the Cretaceous.
       </p>
-      <ResearchImage src={late_cretaceous} alt="A Late Cretaceous enantiornithine skull" maxWidth={500} />
+      <ResearchImage slug="best-preserved-late-cretaceous-enantiornithine" maxWidth={500} />
 
       <Heading as="h5" size="label" text='The best-preserved Late Cretaceous enantiornithine known to date.' />
       <p className="mb-4">

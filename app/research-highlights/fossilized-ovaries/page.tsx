@@ -1,4 +1,3 @@
-import fossilizedOvaries from "@/app/research-highlights/fossilized-ovaries/fossilized-ovaries.jpg"
 import { Heading } from "@/components/ui/typography";
 import { ResearchArticle, ResearchImage } from "@/components/research-article";
 import { createResearchMetadata } from "@/lib/research-highlights";
@@ -22,7 +21,7 @@ export default function Page() {
         I described nine fossil birds from the Jehol preserving remnants of the ovary. These specimens indicate that the loss of the right ovary occurred very early in avian evolution.
       </p>
 
-      <ResearchImage src={fossilizedOvaries} alt="Fossilized ovaries in an enantiornithine bird" maxWidth={500} />
+      <ResearchImage slug="fossilized-ovaries" maxWidth={500} />
 
       <Heading as="h5" size="label" text='Summary' />
       <p className="mb-4">
